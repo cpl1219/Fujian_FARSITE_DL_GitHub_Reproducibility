@@ -1,0 +1,13 @@
+{
+  "n_pairs": 300,
+  "original_larger": 275,
+  "coupled_larger": 1,
+  "equal_area": 24,
+  "mean_delta_ha": -369.6075,
+  "median_delta_ha": -366.75,
+  "mean_absolute_delta_ha": 369.9975,
+  "mean_area_ratio_coupled_to_original": 0.3080022233506011,
+  "wilcoxon_statistic": 9.0,
+  "wilcoxon_p": 5.662417668445057e-47,
+  "sequence_example_scenario": "fire_0011"
+}

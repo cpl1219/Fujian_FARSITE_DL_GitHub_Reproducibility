@@ -1,0 +1,8 @@
+﻿"asset","role","archive_location","size_bytes","sha256","included_in_git"
+"AsterGdem30.tif","DEM","external/raw/geospatial/AsterGdem30.tif","592555780","2B008CE6DD8DA20B9D7AD7880B6C04E60F27F45FFC7639541208D7C48B9259AD","no"
+"krwload.tif","fuel raster","external/raw/geospatial/krwload.tif","296167849","2565AA4105581A5C717C406012E738B056BC86C8A1152EA25ED809BA85706CFA","no"
+"fj_glc_fc301.tif","land cover raster","external/raw/geospatial/fj_glc_fc301.tif","1325253994","AA1A83947ED0137C5C6C4A90D0204D86ED739C9CF78CE7E0FE5A5761943FF451","no"
+"fujian.lcp","FARSITE landscape","external/raw/geospatial/fujian.lcp","42381116","E54CB25081A23AEB0D055EC911F50AAF9BD33D278775740A7CEA1EC38239CB3A","no"
+"output_firms300.zip","coupled perimeter archive","external/raw/perimeters/output_firms300.zip","294372032","43B0F5287FF266B22D542F9C79D3D4E8DDEA55ECF89977A5F6A47A8C3787B82A","no"
+"耦合火场文件.zip","coupled perimeter archive alternate","external/raw/perimeters/耦合火场文件.zip","159859745","14BE45F6B10663F379453E65B22A94B33E26218F23C92C057D2FAE3834578D1F","no"
+"未耦合火场.zip","original perimeter archive","external/raw/perimeters/未耦合火场.zip","181497994","A32EFF11B428EDE9C06EA5CB8EF840D812F803962AD181A27795D5D7328FAE34","no"

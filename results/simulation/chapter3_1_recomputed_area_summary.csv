@@ -1,0 +1,4 @@
+﻿simulator,n,mean_ha,sd_ha,median_ha,q1_ha,q3_ha,min_ha,max_ha,zero_growth_scenarios
+Original FARSITE,300,469.7775,281.29089645806874,486.0,234.5625,695.25,9.0,1224.0,0
+Coupled FARSITE,300,100.17,82.53098293254908,82.125,45.0,126.5625,9.0,600.75,0
+Paired difference: coupled - original,300,-369.6075,254.31612323485774,-366.75,-578.8125,-147.375,-1215.0,58.5,24

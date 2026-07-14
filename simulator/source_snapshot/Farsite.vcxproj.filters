@@ -1,0 +1,299 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="barriers.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="burnupw.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="cdtlib.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="deadfuelmoisture.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Far_BSG.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FARSITE.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="farsite.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Farsite5.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FMC_CFMC.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FMC_CI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FMC_FE2.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsairatk.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsairdlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsatkdlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsdattyp.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsoutput.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsx4.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxlandt.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxpfront.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxsync.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxw.hpp">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwaccl.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwatm.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwattk.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwbar.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwdvct.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwignt.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="fsxwshap.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="icf_def.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="newfms.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="NN_Def.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="PerimeterData.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="polygon.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="rand3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="semtime.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="shapefil.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="splinex.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="themes.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="vec.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Array2D.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ascii_grid.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="couple.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="barriers.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="burnupw.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="cdtlib.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="crossthread.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dbfopen.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="deadfuelmoisture.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Far_BSG.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Far_Cond.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Far_FPC.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FARSITE.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="Farsite5.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_CI.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_CI2.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_CI3.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_CI4.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_FE2.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_FE22.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_FE3.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsairatk.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxpfront.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxsync.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwaccl.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwatm.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwattk.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwbar.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwburn4.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwcrwn.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwenvt2.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwfms2.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwfotp.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwignt.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwmech.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwrast.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwshap.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwspot.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwutil.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="fsxwvect.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="gridthem.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="icf_chk.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="newclip.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="newfms.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="nn_cls.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="PerimeterData.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="polygon.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="rand3.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="semtime.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="shpopen.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="TestFARSITE.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="icf_input.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FMC_CFMC.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="vec.cpp">
+      <Filter>资源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

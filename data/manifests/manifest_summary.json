@@ -1,0 +1,23 @@
+{
+  "paired_rows": 300,
+  "valid_pairs": 300,
+  "split_counts": {
+    "train": 210,
+    "test": 45,
+    "val": 45
+  },
+  "hotspot_counts": {
+    "0": 52,
+    "1": 31,
+    "2": 17,
+    "3": 25,
+    "4": 39,
+    "5": 37,
+    "6": 23,
+    "7": 30,
+    "8": 46
+  },
+  "primary_hotspot_count": 52,
+  "manifest": "data/manifests/scenario_metadata.csv",
+  "missing": null
+}

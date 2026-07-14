@@ -1,0 +1,7 @@
+{
+  "real_root": "external/raw/Sim2Real-Fire_Dataset_real_data",
+  "zip_count": 240,
+  "ok_count": 240,
+  "total_zip_size_bytes": 2138003945,
+  "inventory_csv": "data/manifests/sim2real_real_dataset_inventory.csv"
+}

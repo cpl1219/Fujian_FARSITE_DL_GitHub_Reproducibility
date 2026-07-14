@@ -1,0 +1,41 @@
+{
+  "project_root": "..",
+  "experiment_name": "fujian_farsite_wind_fire_coupling_comparison",
+  "study_area": "Fujian Province, China",
+  "crs": "EPSG:32650",
+  "simulation": {
+    "duration_hours": 24,
+    "frame_interval_minutes": 60,
+    "history_frames": 3,
+    "forecast_frames": 1
+  },
+  "rasterization": {
+    "patch_size": 96,
+    "cell_size_m": 150,
+    "assume_perimeter_crs": "EPSG:32650"
+  },
+  "split": {
+    "train_scenarios": 210,
+    "validation_scenarios": 45,
+    "test_scenarios": 45,
+    "random_seed": 42
+  },
+  "training": {
+    "model_architecture": "Integrated two-stream ConvLSTM-attention-U-Net",
+    "epochs": 100,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "hidden_channels": 16,
+    "attention_heads": 2,
+    "attention_token_size": 6,
+    "num_workers": 0,
+    "device": "cuda",
+    "early_stopping_patience": 20,
+    "early_stopping_metric": "validation_iou",
+    "bce_weight": 1.0,
+    "dice_weight": 1.0,
+    "bce_pos_weight": null,
+    "prediction_threshold": 0.5
+  }
+}
+

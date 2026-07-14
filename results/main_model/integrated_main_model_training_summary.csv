@@ -1,0 +1,3 @@
+﻿train_variant,training_label_source,epochs_run,best_epoch,best_val_f1,best_val_iou,best_val_auprc,final_train_loss,final_learning_rate
+baseline,Original FARSITE,46,26,0.7561012162753176,0.6078478684761017,0.8174261211452294,0.1789406209022968,0.000125
+coupled,Coupled FARSITE,56,36,0.8829338183817427,0.7904042230093317,0.9381726987969892,0.0814211427681631,3.125e-05

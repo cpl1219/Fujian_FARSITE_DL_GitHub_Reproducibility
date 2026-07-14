@@ -1,0 +1,13 @@
+{
+  "n_test_samples_per_evaluation": 990,
+  "original_same_source_f1": 0.7657847891839172,
+  "coupled_same_source_f1": 0.8766197778204696,
+  "original_same_source_iou": 0.620462939163096,
+  "coupled_same_source_iou": 0.7803411253055245,
+  "original_same_source_auprc": 0.8251375196807996,
+  "coupled_same_source_auprc": 0.9344802798405111,
+  "area_mae_ha_original": 30.427272727272726,
+  "area_mae_ha_coupled": 3.7477272727272726,
+  "cross_original_to_coupled_iou": 0.7086393951499189,
+  "cross_coupled_to_original_iou": 0.46670727992686767
+}
