@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated article."
+title: "Fujian FARSITE coupling and deep learning reproducibility package"
+type: software
+authors:
+  - family-names: "REPLACE_WITH_FAMILY_NAME"
+    given-names: "REPLACE_WITH_GIVEN_NAME"
+version: 1.0.0
+date-released: 2026-07-14
+repository-code: "REPLACE_WITH_GITHUB_URL"
+doi: "REPLACE_WITH_ZENODO_DOI"
+
